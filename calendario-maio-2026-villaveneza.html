@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendário Maio 2026 — Villa Veneza</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF8F4;--warm:#FFFDF9;--charcoal:#1C1C1C;--dark:#2A2520;--muted:#7A7268;--border:#E8E3DC;--s1:#4A7C59;--s1l:#EAF3EE;--s1m:#B8D9C4;--s2:#2E6B8A;--s2l:#E3F0F7;--s2m:#A8CEDF;--s3a:#9B6B2E;--s3al:#F5EDE0;--s3am:#DFC09A;--s3b:#6B4A9B;--s3bl:#EDEBF5;--s3bm:#C4B8DF;--s4:#9B3A2E;--s4l:#F5E8E6;--s4m:#DFB4AE;--gold:#C9A96E;--goldl:#F7F0E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--charcoal);min-height:100vh}
+.hdr{background:var(--dark);padding:2.5rem 3rem 2rem;position:relative;overflow:hidden}
+.hdr::before{content:'';position:absolute;top:-40px;right:-40px;width:280px;height:280px;border-radius:50%;background:rgba(201,169,110,.08)}
+.hdr::after{content:'';position:absolute;bottom:-60px;left:20%;width:180px;height:180px;border-radius:50%;background:rgba(201,169,110,.05)}
+.hdr-inner{max-width:1200px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.brand{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--gold);letter-spacing:.04em;margin-bottom:.3rem}
+.hdr-title{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:500;color:#FFF;line-height:1.1}
+.hdr-sub{font-size:.8rem;color:rgba(255,255,255,.45);margin-top:.4rem;font-weight:300;letter-spacing:.03em}
+.hdr-pills{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hpill{font-size:.68rem;padding:4px 12px;border-radius:20px;border:1px solid rgba(201,169,110,.3);color:var(--gold);letter-spacing:.04em}
+.ctn{max-width:1200px;margin:0 auto;padding:1.75rem 2rem 4rem}
+.tabs{display:flex;gap:2px;margin-bottom:1.75rem;border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{padding:10px 17px;font-size:.8rem;letter-spacing:.04em;color:var(--muted);border:none;background:none;cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;font-family:'DM Sans',sans-serif}
+.tab:hover{color:var(--charcoal)}
+.tab.active{color:var(--charcoal);border-bottom-color:var(--gold);font-weight:500}
+.panel{display:none;animation:fi .22s ease}
+.panel.active{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.sl{font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:1.75rem 0 .8rem;padding-bottom:.45rem;border-bottom:1px solid var(--border)}
+.sl:first-child{margin-top:0}
+.notice{background:var(--warm);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:.85rem 1.1rem;font-size:.8rem;color:var(--dark);line-height:1.7;margin-bottom:1.5rem}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:11px;margin-bottom:1.75rem}
+.sc{background:var(--warm);border:1px solid var(--border);border-radius:10px;padding:1rem 1.1rem;text-align:center}
+.sv{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--charcoal);line-height:1;margin-bottom:.3rem}
+.sk{font-size:.7rem;color:var(--muted);line-height:1.4}
+.wc{background:var(--warm);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.5rem;margin-bottom:.8rem;transition:box-shadow .2s}
+.wc:hover{box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.wh{display:flex;align-items:flex-start;gap:11px;margin-bottom:.7rem}
+.wa{width:4px;border-radius:4px;flex-shrink:0;align-self:stretch;min-height:38px}
+.wt{font-family:'Playfair Display',serif;font-size:1rem;font-weight:500;color:var(--charcoal);margin-bottom:.18rem}
+.ws{font-size:.75rem;color:var(--muted);line-height:1.5}
+.wb{font-size:.8rem;color:#4A4540;line-height:1.75;margin-bottom:.8rem}
+.wb strong{color:var(--charcoal);font-weight:500}
+.pills{display:flex;flex-wrap:wrap;gap:5px}
+.pill{font-size:.67rem;font-weight:500;padding:3px 9px;border-radius:20px;letter-spacing:.03em}
+.p1{background:var(--s1l);color:var(--s1);border:1px solid var(--s1m)}
+.p2{background:var(--s2l);color:var(--s2);border:1px solid var(--s2m)}
+.p3a{background:var(--s3al);color:var(--s3a);border:1px solid var(--s3am)}
+.p3b{background:var(--s3bl);color:var(--s3b);border:1px solid var(--s3bm)}
+.p4{background:var(--s4l);color:var(--s4);border:1px solid var(--s4m)}
+.pg{background:var(--goldl);color:#8B6B3A;border:1px solid #E0C990}
+.px{background:#F1EEE9;color:#6A6258;border:1px solid #D8D3CB}
+.cl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:.85rem}
+.leg{display:flex;align-items:center;gap:5px;font-size:.72rem;color:var(--muted)}
+.ld{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.ch{font-size:.66rem;font-weight:500;text-align:center;color:var(--muted);padding:3px;letter-spacing:.04em}
+.cc{min-height:75px;border-radius:7px;border:1px solid var(--border);padding:5px 6px;background:var(--warm);cursor:pointer;transition:all .15s;font-size:.66rem;line-height:1.38;color:var(--muted)}
+.cc:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.ce{border-color:transparent;background:transparent;cursor:default}
+.ce:hover{transform:none;box-shadow:none}
+.cn{font-size:.75rem;font-weight:500;color:var(--charcoal);margin-bottom:3px;display:block}
+.cw1{background:var(--s1l);border-color:var(--s1m)}
+.cw2{background:var(--s2l);border-color:var(--s2m)}
+.cw3a{background:var(--s3al);border-color:var(--s3am)}
+.cw3b{background:var(--s3bl);border-color:var(--s3bm)}
+.cw4{background:var(--s4l);border-color:var(--s4m)}
+.ckey{background:var(--s1m);border-color:var(--s1)}
+.ckey .cn{color:#1A3D27;font-weight:700}
+.tw{overflow-x:auto;margin-bottom:1.5rem;border-radius:10px;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:.76rem;background:var(--warm)}
+thead th{font-size:.66rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:9px 11px;background:var(--cream);border-bottom:1px solid var(--border);text-align:left;white-space:nowrap}
+tbody td{padding:9px 11px;border-bottom:1px solid var(--border);color:var(--dark);line-height:1.6;vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#FAF6F0}
+tbody td strong{color:var(--charcoal);font-weight:500}
+.rs1 td{background:var(--s1l)!important}.rs1:hover td{background:#D0EBD8!important}
+.rs2 td{background:var(--s2l)!important}.rs2:hover td{background:#C5DFED!important}
+.rs3a td{background:var(--s3al)!important}.rs3a:hover td{background:#EDD8B8!important}
+.rs3b td{background:var(--s3bl)!important}.rs3b:hover td{background:#D9D0EE!important}
+.rs4 td{background:var(--s4l)!important}.rs4:hover td{background:#EDD0CC!important}
+.tag{display:inline-block;font-size:.62rem;font-weight:500;padding:1px 7px;border-radius:20px;margin:1px 2px 1px 0}
+.tig{background:#EDE8F8;color:#5B3EB3}
+.ttk{background:#E3F8F4;color:#1A7A68}
+.twa{background:#E8F5E9;color:#2E7D32}
+.tem{background:#E3EFF8;color:#1A5680}
+.overlay{position:fixed;inset:0;background:rgba(28,28,28,.55);backdrop-filter:blur(4px);display:none;z-index:999;align-items:center;justify-content:center;padding:1.5rem}
+.overlay.open{display:flex}
+.modal{background:var(--warm);border-radius:16px;border:1px solid var(--border);padding:1.75rem;max-width:520px;width:100%;max-height:85vh;overflow-y:auto;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.15);animation:su .22s ease}
+@keyframes su{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+.mcl{position:absolute;top:13px;right:15px;width:26px;height:26px;border-radius:50%;border:1px solid var(--border);background:var(--cream);cursor:pointer;font-size:13px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.mcl:hover{background:var(--border)}
+.mey{font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.mti{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:500;color:var(--charcoal);margin-bottom:.9rem;line-height:1.35;padding-right:1.5rem}
+.mbo{font-size:.8rem;color:#4A4540;line-height:1.8}
+.mbo strong{color:var(--charcoal);font-weight:500}
+.mbo hr{border:none;border-top:1px solid var(--border);margin:.8rem 0}
+.ng{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:11px;margin-top:.7rem}
+.nc{background:var(--warm);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.2rem;display:flex;gap:12px}
+.nn{font-family:'Playfair Display',serif;font-size:1.55rem;color:var(--gold);line-height:1;flex-shrink:0;margin-top:2px}
+.nt{font-size:.8rem;font-weight:500;color:var(--charcoal);margin-bottom:.28rem}
+.nb{font-size:.73rem;color:var(--muted);line-height:1.6}
+@media(max-width:700px){.hdr{padding:1.5rem 1.25rem 1.2rem}.hdr-title{font-size:1.55rem}.ctn{padding:1.2rem 1rem 3rem}.cc{min-height:58px;font-size:.58rem}.cn{font-size:.68rem}}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-inner">
+    <div>
+      <div class="brand">Villa Veneza</div>
+      <div class="hdr-title">Calendário Maio 2026</div>
+      <div class="hdr-sub">Planejamento Comercial · Social · CRM · E-mail Marketing</div>
+    </div>
+    <div class="hdr-pills">
+      <span class="hpill">01–10 Dia das Mães</span>
+      <span class="hpill">11–15 Reativação</span>
+      <span class="hpill">17–19 PIX Day</span>
+      <span class="hpill">20–25 Kits Blusas</span>
+      <span class="hpill">26–31 Kits Calças</span>
+    </div>
+  </div>
+</div>
+
+<div class="ctn">
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('geral',this)">Visão geral</button>
+    <button class="tab" onclick="showTab('semanas',this)">4 Semanas</button>
+    <button class="tab" onclick="showTab('cal',this)">Calendário</button>
+    <button class="tab" onclick="showTab('social',this)">Social — Posts</button>
+    <button class="tab" onclick="showTab('crm',this)">CRM / WhatsApp</button>
+    <button class="tab" onclick="showTab('email',this)">E-mail</button>
+    <button class="tab" onclick="showTab('passos',this)">Próximos Passos</button>
+  </div>
+
+  <!-- VISÃO GERAL -->
+  <div id="panel-geral" class="panel active">
+    <div class="notice"><strong>Maio começa na sexta-feira, dia 01.</strong> O mês é estruturado em 4 semanas comerciais com produto-âncora e mecânica específica por período. A maior alavanca de receita está concentrada na Semana do Dia das Mães (01–10), com dois Kits inéditos para a Villa Veneza.</div>
+    <div class="sl">Resumo executivo</div>
+    <div class="sg">
+      <div class="sc"><div class="sv">4</div><div class="sk">Semanas comerciais distintas</div></div>
+      <div class="sc"><div class="sv">~105</div><div class="sk">Conteúdos sociais (2R+5St+1C/dia)</div></div>
+      <div class="sc"><div class="sv">12</div><div class="sk">Disparos de e-mail</div></div>
+      <div class="sc"><div class="sv">13</div><div class="sk">Campanhas WA / Martz</div></div>
+      <div class="sc"><div class="sv">2</div><div class="sk">Kits inéditos lançados</div></div>
+      <div class="sc"><div class="sv">11/05</div><div class="sk">Data-âncora principal</div></div>
+    </div>
+    <div class="sl">Diagnóstico de abril → decisões de maio</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1.75rem">
+      <div class="wc" style="margin-bottom:0">
+        <div style="font-size:.68rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--s4);margin-bottom:.45rem">Problemas herdados</div>
+        <div class="wb">85% campanhas Martz pausadas (3 de 20 ativas)<br>E-mail CTR em 0,04% — crítico<br>ROAS Paid Social abaixo da média geral<br>22,4% tráfego Unassigned (UTM ausente)<br>Google Ads: 5 sessões e R$0 de receita</div>
+      </div>
+      <div class="wc" style="margin-bottom:0">
+        <div style="font-size:.68rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--s1);margin-bottom:.45rem">Alavancas de maio</div>
+        <div class="wb">Jogger Bege: melhor conversão (4,31%)<br>Cós c/ Elástico: 11,4% add-to-cart<br>Campanha de aniversário: +86,6% receita em abr<br>Organic Social converte a 9,18% vs 6,28% Paid<br>11k+ clientes inativos na Martz aguardando</div>
+      </div>
+    </div>
+    <div class="sl">Estrutura das 4 semanas</div>
+    <div class="wc"><div class="wh"><div class="wa" style="background:var(--s1)"></div><div><div class="wt">Semana 1 — 01 a 10/05 · Kits Dia das Mães</div><div class="ws">Produto inédito: 2 Kits Linho + Frete Grátis + Sacola de Presente · Base VIP + Novos clientes · SEDEX grátis Sul/Sudeste 06–08/05</div></div></div><div class="pills"><span class="pill p1">Kit 1: Regata V + Reta Barra Italiana</span><span class="pill p1">Kit 2: Canelada Gola + Jogger</span><span class="pill pg">Sacola presente grátis</span><span class="pill pg">Frete grátis</span><span class="pill px">SEDEX grátis Sul/SE 06–08/05</span></div></div>
+    <div class="wc"><div class="wh"><div class="wa" style="background:var(--s2)"></div><div><div class="wt">Semana 2 — 11 a 15/05 · Reativação de Base</div><div class="ws">Frete grátis sem mínimo de compra · 11k+ clientes inativos · Régua WA 3 mensagens (D0/D2/D4)</div></div></div><div class="pills"><span class="pill p2">Inativos 60–120 dias</span><span class="pill p2">Frete grátis sem mínimo</span><span class="pill px">WA + E-mail integrados</span></div></div>
+    <div class="wc"><div class="wh"><div class="wa" style="background:var(--s3a)"></div><div><div class="wt">Semana 3A — 17 a 19/05 · Dia do PIX</div><div class="ws">Flash Sale exclusiva PIX · Caixa rápido D+0 · Base ativa compradores 0–90 dias</div></div></div><div class="pills"><span class="pill p3a">PIX = D+0 confirmação</span><span class="pill p3a">Condição exclusiva 3 dias</span><span class="pill px">E-mail + WA urgência</span></div></div>
+    <div class="wc"><div class="wh"><div class="wa" style="background:var(--s3b)"></div><div><div class="wt">Semana 3B — 20 a 25/05 · Lançamento Kits Blusas</div><div class="ws">Produto novo exclusivo VV · Teaser 20/05, revelação 21/05, empurrada paid social 22–25/05</div></div></div><div class="pills"><span class="pill p3b">Kits blusas exclusivos VV</span><span class="pill p3b">Lançamento inédito</span><span class="pill px">Social + Tráfego pago</span></div></div>
+    <div class="wc"><div class="wh"><div class="wa" style="background:var(--s4)"></div><div><div class="wt">Semana 4 — 26 a 31/05 · Kits de Calças com Desconto</div><div class="ws">7% de desconto em kits selecionados · Fechamento de mês · Urgência de fim de mês</div></div></div><div class="pills"><span class="pill p4">7% desconto no kit</span><span class="pill p4">Kits curados selecionados</span><span class="pill px">Não comunicar como liquidação</span></div></div>
+  </div>
+
+  <!-- 4 SEMANAS -->
+  <div id="panel-semanas" class="panel">
+    <div class="sl">Semana 1 — 01 a 10/05 · Dia das Mães</div>
+    <div class="wc"><div class="wb">
+      <strong>Produto âncora:</strong> Kit Dia das Mães — dois kits inéditos na Villa Veneza.<br><br>
+      <strong>Kit 1:</strong> Blusa Feminina Regata em Linho Decote V + Calça Feminina em Linho Reta Barra Italiana<br>
+      <strong>Kit 2:</strong> Blusa Feminina Canelada Regata com Gola + Calça Jogger Feminina em Linho<br><br>
+      <strong>Bônus incluso em todo kit:</strong> Frete Grátis (todo o Brasil) + Sacola de Presente Villa Veneza (embalagem especial sem custo adicional).<br><br>
+      <strong>Segmentação:</strong><br>
+      • <em>Base de clientes (CRM/WA):</em> kit completo com todos os benefícios + acesso VIP desde 01/05<br>
+      • <em>Novos clientes (tráfego pago/orgânico):</em> foco na sacola de presente — "qualquer compra na semana do Dia das Mães já vem embalada para presentear"<br><br>
+      <strong>SEDEX Grátis (06 a 08/05):</strong> Exclusivo Sul e Sudeste. Chamada: "Ainda dá tempo de receber até o domingo". Priorizar PIX (D+0 garante mais folga logística).<br><br>
+      <strong>Gatilho:</strong> Reciprocidade + Urgência de prazo · <strong>Narrativa:</strong> "O presente que ela vai usar todo dia — não só no domingo."
+    </div></div>
+    <div class="sl">Semana 2 — 11 a 15/05 · Reativação</div>
+    <div class="wc"><div class="wb">
+      <strong>Foco:</strong> Reativar clientes inativos 60–180 dias com frete grátis sem mínimo de compra — a oferta mais acessível para reduzir a barreira de retorno.<br><br>
+      <strong>Mecânica:</strong> Frete grátis sem valor mínimo. Sem desconto em produto. A oferta é no frete, não na margem.<br><br>
+      <strong>Prioridade 1:</strong> 60–120 dias (~3.700 clientes Martz) — maior responsividade<br>
+      <strong>Prioridade 2:</strong> 120–180 dias — copy de saudade mais explícita<br><br>
+      <strong>Régua WA:</strong> D0 (11/05) saudade sem oferta → D2 (13/05) frete grátis revelado → D4 (15/05) última chance<br>
+      <strong>Tom:</strong> Próximo e acolhedor. "A gente estava com saudade de você."
+    </div></div>
+    <div class="sl">Semana 3A — 17 a 19/05 · Dia do PIX</div>
+    <div class="wc"><div class="wb">
+      <strong>Foco:</strong> Flash Sale exclusiva PIX. Caixa rápido via D+0. Base ativa (compradores 0–90 dias).<br><br>
+      <strong>Mecânica:</strong> Condição especial válida apenas para pagamentos via PIX durante os 3 dias.<br><br>
+      <strong>Narrativa:</strong> "PIX no Dia do PIX — condição que só existe nesses 3 dias." Urgência de tempo, não de preço.<br><br>
+      <strong>Cronograma:</strong> WA D-1 (16/05 20h) → E-mail abertura 17/05 8h → Stories countdown → WA urgência 19/05 12h → E-mail last call
+    </div></div>
+    <div class="sl">Semana 3B — 20 a 25/05 · Kits Blusas</div>
+    <div class="wc"><div class="wb">
+      <strong>Foco:</strong> Produto novo exclusivo Villa Veneza — kits de blusas. Primeiro lançamento desse formato na marca.<br><br>
+      <strong>Estratégia:</strong> Teaser/bastidores 20–21/05 (curiosidade) → Lançamento oficial 22/05 → Paid Social empurrado 23–25/05.<br><br>
+      <strong>Paid Social:</strong> Lookalike de compradores de blusas + interesse em moda feminina.<br>
+      <strong>Gatilho:</strong> Novidade + Exclusividade ("só na Villa Veneza, nunca vimos antes")
+    </div></div>
+    <div class="sl">Semana 4 — 26 a 31/05 · Kits Calças com 7% de Desconto</div>
+    <div class="wc"><div class="wb">
+      <strong>Foco:</strong> Fechamento de mês com kits de calças selecionados — 7% aplicado no valor do kit. Giro de estoque + receita de fechamento.<br><br>
+      <strong>Sugestão de kits:</strong> Jogger Preta + Bege; Reta Cru + Marrom; Reta Verde Menta + Cinza. O desconto já está no preço, sem código de cupom.<br><br>
+      <strong>Narrativa:</strong> "Kit curado com condição especial de fechamento — só até domingo." Nunca comunicar como liquidação.<br><br>
+      <strong>Atenção:</strong> Verificar estoque por cor/tamanho antes de comunicar. Cadastrar no Shoppub com desconto aplicado até 24/05.
+    </div></div>
+  </div>
+
+  <!-- CALENDÁRIO -->
+  <div id="panel-cal" class="panel">
+    <div class="cl">
+      <div class="leg"><div class="ld" style="background:var(--s1)"></div>S1 Dia das Mães (01–10)</div>
+      <div class="leg"><div class="ld" style="background:var(--s2)"></div>S2 Reativação (11–15)</div>
+      <div class="leg"><div class="ld" style="background:var(--s3a)"></div>S3A PIX Day (17–19)</div>
+      <div class="leg"><div class="ld" style="background:var(--s3b)"></div>S3B Kits Blusas (20–25)</div>
+      <div class="leg"><div class="ld" style="background:var(--s4)"></div>S4 Kits Calças (26–31)</div>
+    </div>
+    <div class="notice" style="font-size:.74rem">Clique em qualquer dia para ver o plano detalhado.</div>
+    <div class="cg">
+      <div class="ch">DOM</div><div class="ch">SEG</div><div class="ch">TER</div><div class="ch">QUA</div><div class="ch">QUI</div><div class="ch">SEX</div><div class="ch">SÁB</div>
+      <div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div>
+      <div class="cc cw1" onclick="od(1)"><span class="cn">01 sex</span>🎀 Lança Kits<br>E-mail base VIP<br>Reel apresentação</div>
+      <div class="cc cw1" onclick="od(2)"><span class="cn">02 sáb</span>WA base quente<br>Stories Kit 1<br>Reel look completo</div>
+      <div class="cc cw1" onclick="od(3)"><span class="cn">03 dom</span>Stories Kit 2<br>Reel "presentear"<br>Carrossel kits</div>
+      <div class="cc cw1" onclick="od(4)"><span class="cn">04 seg</span>Reforço E-mail<br>Reel sacola<br>WA novos clientes</div>
+      <div class="cc cw1" onclick="od(5)"><span class="cn">05 ter</span>Stories bastidores<br>Reel "seu kit"<br>Carrossel looks</div>
+      <div class="cc cw1" onclick="od(6)"><span class="cn">06 qua</span>🚚 SEDEX GRÁTIS<br>E-mail Sul/SE<br>WA urgência</div>
+      <div class="cc cw1" onclick="od(7)"><span class="cn">07 qui</span>Stories countdown<br>Reel "tempo"<br>WA reforço</div>
+      <div class="cc cw1" onclick="od(8)"><span class="cn">08 sex</span>Stories urgência<br>Reel last call<br>Carrossel provas</div>
+      <div class="cc cw1" onclick="od(9)"><span class="cn">09 sáb</span>E-mail last call<br>Reel "perfeito"<br>WA last call</div>
+      <div class="cc ckey" onclick="od(10)"><span class="cn">10 dom</span>🌸 DIA DAS MÃES<br>Post celebração<br>Sem oferta</div>
+      <div class="cc cw2" onclick="od(11)"><span class="cn">11 seg</span>🔄 Reativ. D0<br>WA saudade<br>Reel novidades</div>
+      <div class="cc cw2" onclick="od(12)"><span class="cn">12 ter</span>Stories bastidores<br>Reel coleção<br>Carrossel looks</div>
+      <div class="cc cw2" onclick="od(13)"><span class="cn">13 qua</span>WA D2 frete<br>E-mail reativ.<br>Reel estilo</div>
+      <div class="cc cw2" onclick="od(14)"><span class="cn">14 qui</span>Stories UGC<br>Reel "voltei"<br>WA reforço</div>
+      <div class="cc cw2" onclick="od(15)"><span class="cn">15 sex</span>WA D4 last call<br>E-mail urgência<br>Reel + Stories</div>
+      <div class="cc" onclick="od(16)"><span class="cn">16 sáb</span>WA pré-PIX<br>Stories teaser<br>Reel teaser</div>
+      <div class="cc cw3a" onclick="od(17)"><span class="cn">17 dom</span>💳 PIX DAY<br>E-mail abertura<br>Stories countdown</div>
+      <div class="cc cw3a" onclick="od(18)"><span class="cn">18 seg</span>Reel PIX<br>WA reforço<br>Stories oferta</div>
+      <div class="cc cw3a" onclick="od(19)"><span class="cn">19 ter</span>WA last call<br>E-mail urgência<br>Stories fecham.</div>
+      <div class="cc cw3b" onclick="od(20)"><span class="cn">20 qua</span>🆕 Teaser Blusas<br>Stories mistério<br>Reel bastidores</div>
+      <div class="cc cw3b" onclick="od(21)"><span class="cn">21 qui</span>Revelação Kits<br>Reel apresentação<br>Stories "chegou"</div>
+      <div class="cc cw3b" onclick="od(22)"><span class="cn">22 sex</span>E-mail lançamento<br>Reel looks<br>WA base ativa</div>
+      <div class="cc cw3b" onclick="od(23)"><span class="cn">23 sáb</span>Reel exclusividade<br>Stories depoim.<br>Carrossel looks</div>
+      <div class="cc cw3b" onclick="od(24)"><span class="cn">24 dom</span>Reel "como usar"<br>WA compradores<br>Stories</div>
+      <div class="cc cw3b" onclick="od(25)"><span class="cn">25 seg</span>E-mail kits<br>Reel UGC<br>Stories</div>
+      <div class="cc cw4" onclick="od(26)"><span class="cn">26 ter</span>🔖 Kits Calças 7%<br>E-mail abertura<br>WA base</div>
+      <div class="cc cw4" onclick="od(27)"><span class="cn">27 qua</span>Reel "kit curado"<br>Stories combin.<br>Carrossel</div>
+      <div class="cc cw4" onclick="od(28)"><span class="cn">28 qui</span>WA reforço<br>Reel benefício<br>Stories urgência</div>
+      <div class="cc cw4" onclick="od(29)"><span class="cn">29 sex</span>E-mail last call<br>Reel countdown<br>WA last call</div>
+      <div class="cc cw4" onclick="od(30)"><span class="cn">30 sáb</span>Stories urgência<br>Reel "últimas h."<br>WA fechamento</div>
+      <div class="cc cw4" onclick="od(31)"><span class="cn">31 dom</span>Reel encerram.<br>Stories recap<br>Post relacional</div>
+      <div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div><div class="cc ce"></div>
+    </div>
+  </div>
+
+  <!-- SOCIAL -->
+  <div id="panel-social" class="panel">
+    <div class="notice"><strong>Volume:</strong> 2 Reels + 5 Stories + 1 Carrossel por dia ativo. &nbsp;|&nbsp; <strong>Horários:</strong> Reel 1 → 12h · Reel 2 → 19h · Carrossel → 18h · Stories → 8h / 10h / 13h / 17h / 20h &nbsp;|&nbsp; <strong>Dist.:</strong> 40% Alcance · 30% Relacionamento · 30% Conversão</div>
+
+    <div class="sl">Semana 1 — 01 a 10/05 · Kits Dia das Mães</div>
+    <div class="tw"><table>
+      <thead><tr><th>Dia</th><th>Reel 1 — 12h</th><th>Reel 2 — 19h</th><th>Carrossel — 18h</th><th>Stories (5 pautas)</th></tr></thead>
+      <tbody>
+        <tr class="rs1"><td><strong>01/05 Sex</strong></td><td>Apresentação dos 2 kits · "Dois looks pensados para ela" · Close Kit 1 e Kit 2 <span class="tag tig">IG</span><span class="tag ttk">TK</span></td><td>Unboxing da sacola de presente · "Olha como fica lindo embalado" · CTA link kit</td><td>Kit 1 vs Kit 2 — qual é o dela? · 6 slides com detalhes de cada peça e benefícios</td><td>8h "Semana especial começou" | 10h enquete "presenteia ou se presenteia?" | 13h close no linho | 17h sacola presente | 20h link + CTA PIX</td></tr>
+        <tr class="rs1"><td><strong>02/05 Sáb</strong></td><td>Look completo Kit 2 (Canelada + Jogger) · "Ela vai amar usar todo dia" <span class="tag tig">IG</span></td><td>POV: "você acabou de encontrar o presente perfeito" · Sacola + kit em destaque</td><td>5 razões para presentear com moda e não com buquê · Relacional + conversão</td><td>8h bom dia | 10h poll "Jogger ou Reta Barra?" | 13h bastidores sacola | 17h repost cliente | 20h swipe link kits</td></tr>
+        <tr class="rs1"><td><strong>03/05 Dom</strong></td><td>Look completo Kit 1 (Regata V + Reta Barra) · "Elegância e conforto no mesmo look" <span class="tag tig">IG</span><span class="tag ttk">TK</span></td><td>"O que vestir no Dia das Mães" · 3 sugestões incluindo os kits</td><td>Kit Dia das Mães — o que vem incluso · Peças + frete + sacola detalhados</td><td>8h "segunda tem surpresa?" | 10h quiz "qual kit é seu estilo?" | 13h bastidores Franca | 17h close Kit 1 | 20h "garante antes que acabe"</td></tr>
+        <tr class="rs1"><td><strong>04/05 Seg</strong></td><td>"Frete + sacola grátis: o kit que ela realmente vai usar" · Persona Econômica</td><td>Close nos detalhes da Blusa Canelada Gola · Textura linho + caimento</td><td>Guia do presenteador: como acertar no presente · 6 dicas com kits como solução</td><td>8h "ainda dá tempo" | 10h contador regressivo até 10/05 | 13h detalhe linho | 17h depoimento cliente | 20h "sacola inclusa hoje"</td></tr>
+        <tr class="rs1"><td><strong>05/05 Ter</strong></td><td>Bastidores — como surgiu a ideia do Kit Dia das Mães · Humanização da marca</td><td>DSB: "Já comprou presente que ficou na gaveta?" → Kit VV → "Ela usa toda semana"</td><td>Look de cada kit em 3 ocasiões: trabalho, passeio, casual · 6 slides styling</td><td>8h bastidores produção | 10h "qual kit escolheria?" (enquete) | 13h unboxing sacola | 17h depoimento Kit 2 | 20h swipe comprar</td></tr>
+        <tr class="rs1"><td><strong>06/05 Qua</strong></td><td>🚚 "Mora no Sul ou Sudeste? Sedex grátis hoje, amanhã e sexta — ainda dá tempo"</td><td>Comparativo bem-humorado: "Presente de última hora vs Kit Villa Veneza"</td><td>Sul e Sudeste — prazo de entrega por estado · Mapa visual + CTA PIX</td><td>8h "Sedex grátis abriu" | 10h countdown "3 dias de Sedex grátis" | 13h prazo por cidade | 17h depoimento Sul/SP | 20h CTA PIX + Sedex</td></tr>
+        <tr class="rs1"><td><strong>07/05 Qui</strong></td><td>"3 razões para a mãe preferir linho a perfume" · Conteúdo de valor + produto</td><td>Urgência: "Último dia do Sedex grátis é amanhã — você ainda vai a tempo"</td><td>Tabela visual de prazo por estado · Sedex grátis Sul/Sudeste em destaque</td><td>8h "entrega garantida?" | 10h poll Sedex ou Normal | 13h bastidores sacola montada | 17h "ainda dá tempo" | 20h link + PIX</td></tr>
+        <tr class="rs1"><td><strong>08/05 Sex</strong></td><td>Last call Sedex grátis · "Hoje é o último dia" · Urgência máxima · CTA direto</td><td>Prova social: "Olha o que chegou para ela" · Unboxing com sacola · Aspiracional</td><td>Provas sociais — prints e depoimentos da semana</td><td>8h "Sedex encerra hoje" | 10h timer countdown | 13h unboxing sacola | 17h "ainda tem tempo" | 20h last call + link</td></tr>
+        <tr class="rs1"><td><strong>09/05 Sáb</strong></td><td>Last call geral S1 · "Amanhã é o dia — garanta agora" · Urgência máxima</td><td>Emocional: "o que ela vai sentir quando abrir a sacola" · Tom aspiracional</td><td>Top motivos para o Kit VV · Síntese da semana em 6 slides</td><td>8h "último dia" | 10h "você ainda não garantiu?" | 13h depoimento real | 17h countdown 24h | 20h "PIX fecha em minutos"</td></tr>
+        <tr class="rs1"><td><strong>10/05 Dom</strong></td><td>Celebração · "Para a mulher que você é" · Sem oferta, só marca</td><td>Bastidores humanizado · "Por que a Villa Veneza faz o que faz" · Brand story</td><td>Feliz Dia das Mães — fotos inspiracionais sem produto direto</td><td>8h "Feliz Dia das Mães" | 10h repost clientes com kits | 13h mensagem equipe VV | 17h celebração relacional | 20h "obrigada por confiar"</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="sl">Semana 2 — 11 a 15/05 · Reativação</div>
+    <div class="tw"><table>
+      <thead><tr><th>Dia</th><th>Reel 1 — 12h</th><th>Reel 2 — 19h</th><th>Carrossel — 18h</th><th>Stories (5 pautas)</th></tr></thead>
+      <tbody>
+        <tr class="rs2"><td><strong>11/05 Seg</strong></td><td>"Novidades que chegaram enquanto você estava sumida" · Tom leve de saudade</td><td>Lançamento suave de novidades · Reels de produto novo</td><td>O que você perdeu em abril — 6 slides de novidades da coleção</td><td>8h "oi, sentimos saudade" | 10h "frete grátis sem mínimo essa semana" | 13h novidade coleção | 17h "só clicar no link" | 20h frete grátis destacado</td></tr>
+        <tr class="rs2"><td><strong>12/05 Ter</strong></td><td>"5 looks que você pode montar agora" · Educativo com produto atual</td><td>Bastidores VV · "Feita em Franca, pensada em você" · Humanização</td><td>Guia de estilo: como usar calça de linho em 5 ocasiões</td><td>8h bastidores equipe | 10h "qual look é o seu?" (enquete) | 13h produto destaque | 17h "frete grátis ainda ativo" | 20h link loja</td></tr>
+        <tr class="rs2"><td><strong>13/05 Qua</strong></td><td>"A roupa que te faz bem desde cedo" · Rotina de manhã com produto</td><td>Prova social — depoimentos de clientes reativadas · "Ela voltou e adorou"</td><td>Por que linho é a melhor escolha para o outono/inverno · Educativo</td><td>8h "condição especial essa semana" | 10h depoimento cliente | 13h close produto | 17h "frete grátis sem mínimo" | 20h WA + CTA</td></tr>
+        <tr class="rs2"><td><strong>14/05 Qui</strong></td><td>UGC / Repost clientes usando as peças · "Você também pode"</td><td>DSB: "Cansada de não ter nada pra usar?" → novidades → look pronto</td><td>Wishlist: as 6 peças mais pedidas da semana · Curadoria com prova social</td><td>8h UGC stories | 10h "qual peça está de olho?" | 13h produto da semana | 17h "última chamada frete grátis" | 20h link + urgência</td></tr>
+        <tr class="rs2"><td><strong>15/05 Sex</strong></td><td>Last call reativação · "Frete grátis sem mínimo só até hoje" · Urgência</td><td>"O que comprar com frete grátis hoje" · Tour rápido pela loja · CTA direto</td><td>Top 6 mais vendidas da semana — carrossel com prova social</td><td>8h "último dia frete grátis" | 10h countdown | 13h "compra agora, chega essa semana" | 17h urgência final | 20h last call link</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="sl">Semana 3A — 17 a 19/05 · Dia do PIX (Pré-aquecimento 16/05)</div>
+    <div class="tw"><table>
+      <thead><tr><th>Dia</th><th>Reel 1 — 12h</th><th>Reel 2 — 19h</th><th>Carrossel — 18h</th><th>Stories (5 pautas)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>16/05 Sáb</strong><br><em style="font-size:.68rem;color:var(--muted)">Pré-aquecimento</em></td><td>Teaser: "Amanhã tem algo exclusivo para quem paga com PIX" · Mistério</td><td>Educativo: "por que PIX é a forma mais inteligente de pagar"</td><td>Teaser visual para PIX Day · Capa + slides de expectativa</td><td>8h "tem algo especial chegando" | 10h "você usa PIX?" (enquete) | 13h teaser produto | 17h "amanhã é o dia" | 20h "coloca o lembrete"</td></tr>
+        <tr class="rs3a"><td><strong>17/05 Dom</strong></td><td>Abertura PIX Day · "Condição especial por 3 dias — só com PIX" · Energia alta</td><td>Produto destaque com narrativa PIX · "Essa peça com PIX fica ainda melhor"</td><td>O que está incluso no PIX Day · Mecânica + produtos + benefício</td><td>8h "PIX Day abriu" | 10h countdown + timer | 13h produto destaque | 17h "já garantiu?" | 20h CTA PIX link</td></tr>
+        <tr class="rs3a"><td><strong>18/05 Seg</strong></td><td>Prova social · "Quem já comprou no PIX Day" · Depoimento</td><td>"Por que tantas pessoas estão comprando hoje" · Urgência social</td><td>Produtos mais procurados no PIX Day · Curadoria em carrossel</td><td>8h "ainda tem tempo" | 10h depoimento cliente | 13h countdown D2 | 17h "último dia amanhã" | 20h reforço link</td></tr>
+        <tr class="rs3a"><td><strong>19/05 Ter</strong></td><td>Last call PIX Day · "Hoje é o último dia — meia-noite fecha"</td><td>"Eu não sabia que tinha essa condição" · Tom de descoberta</td><td>Por que comprar hoje e não amanhã · 4 razões + urgência</td><td>8h "last call PIX Day" | 10h timer meia-noite | 13h urgência | 17h "está acabando" | 20h PIX = D+0 destaque</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="sl">Semana 3B — 20 a 25/05 · Kits Blusas Exclusivos</div>
+    <div class="tw"><table>
+      <thead><tr><th>Dia</th><th>Reel 1 — 12h</th><th>Reel 2 — 19h</th><th>Carrossel — 18h</th><th>Stories (5 pautas)</th></tr></thead>
+      <tbody>
+        <tr class="rs3b"><td><strong>20/05 Qua</strong><br><em style="font-size:.68rem;color:var(--muted)">Teaser</em></td><td>Bastidores · "Está chegando uma novidade que você nunca viu aqui" · Suspense</td><td>Reel detalhe — mostrar tecido/detalhe sem revelar o produto completo</td><td>Teaser: o que está chegando · Slides de curiosidade</td><td>8h "novidade chegando" | 10h "chuta o que é" (enquete) | 13h detalhe produto | 17h "amanhã revela" | 20h "salva esse perfil"</td></tr>
+        <tr class="rs3b"><td><strong>21/05 Qui</strong></td><td>Revelação Kits Blusas · "Chegou — os primeiros kits exclusivos de blusa da VV"</td><td>Apresentação detalhada: cada kit, cada peça, cada combinação possível</td><td>Os Kits Blusas — guia completo · Modelos + combinações + como usar</td><td>8h revelando | 10h tour pelo kit | 13h close nas peças | 17h "qual você escolheria?" (poll) | 20h link de compra</td></tr>
+        <tr class="rs3b"><td><strong>22/05 Sex</strong></td><td>Styling: "3 looks com o Kit Blusas" · Aspiracional · Muito visual</td><td>DSB: "Sempre quis blusa combinando e nunca encontrou?" → Kit VV → Look pronto</td><td>Combinações com kits blusas · Styling em 6 ocasiões</td><td>8h look do dia com kit | 10h depoimento early adopter | 13h detalhes caimento | 17h "já está disponível" | 20h CTA</td></tr>
+        <tr class="rs3b"><td><strong>23/05 Sáb</strong></td><td>Exclusividade · "Você não vai encontrar esse kit em outro lugar" · Persona Premium</td><td>Unboxing/apresentação dos kits como presente · Visual aspiracional</td><td>Por que kits são mais inteligentes que peças avulsas · Educativo + conversão</td><td>8h "kits exclusivos VV" | 10h "você já viu algo assim?" | 13h bastidores da criação | 17h social proof primeiras compras | 20h CTA direto</td></tr>
+        <tr class="rs3b"><td><strong>24/05 Dom</strong></td><td>"Como usar o kit blusa no outono/inverno" · Styling com camadas</td><td>UGC simulado · "Chegou meu kit Villa Veneza" · Persona Recorrente</td><td>Kits blusas — FAQ com objeções reais em carrossel</td><td>8h produto destaque | 10h "qual preferiu?" | 13h depoimento cliente | 17h "ainda tem estoque" | 20h link</td></tr>
+        <tr class="rs3b"><td><strong>25/05 Seg</strong></td><td>Emocional · "Por que a gente criou esses kits" · Bastidores da decisão</td><td>Top combinações com kits blusas + peças da coleção · Crossell</td><td>Semana em fotos: os looks da semana com kits blusas</td><td>8h bastidores | 10h poll final semana | 13h destaque combinações | 17h teaser S4 | 20h CTA</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="sl">Semana 4 — 26 a 31/05 · Kits Calças com 7%</div>
+    <div class="tw"><table>
+      <thead><tr><th>Dia</th><th>Reel 1 — 12h</th><th>Reel 2 — 19h</th><th>Carrossel — 18h</th><th>Stories (5 pautas)</th></tr></thead>
+      <tbody>
+        <tr class="rs4"><td><strong>26/05 Ter</strong></td><td>Abertura · "Kits de calças curados — condição especial de fechamento"</td><td>Apresentação dos kits selecionados · 2 cores que combinam em kit</td><td>Os kits disponíveis — peças, combinações, desconto</td><td>8h "nova semana, novo kit" | 10h "2 calças em kit?" | 13h produto destaque | 17h "7% no kit" | 20h CTA link</td></tr>
+        <tr class="rs4"><td><strong>27/05 Qua</strong></td><td>"Por que ter 2 calças de linho muda seu guarda-roupa" · Educativo</td><td>Styling: "2 calças, 6 looks" · Demonstração de versatilidade</td><td>Guia de combinações: preta + bege, cru + marrom, verde + cinza</td><td>8h "2 calças, dobro de looks" | 10h "qual kit montaria?" | 13h look do dia | 17h provas sociais | 20h link + 7%</td></tr>
+        <tr class="rs4"><td><strong>28/05 Qui</strong></td><td>"Antes de comprar uma calça avulsa, lê isso" · Avulso vs kit</td><td>Bastidores · "Como a gente selecionou os kits" · Humanização</td><td>Comparativo: avulso vs kit · O valor do 7% em reais</td><td>8h "você já calculou?" | 10h "avulso ou kit?" (poll) | 13h benefício em R$ | 17h urgência | 20h CTA</td></tr>
+        <tr class="rs4"><td><strong>29/05 Sex</strong></td><td>Urgência · "3 dias para fechar — o kit some domingo" · Countdown começa</td><td>Prova social · "Quem já comprou o kit diz" · Depoimento</td><td>Top kits mais comprados da semana · Social proof</td><td>8h "3 dias" | 10h depoimento | 13h produto destaque | 17h countdown | 20h "só até domingo"</td></tr>
+        <tr class="rs4"><td><strong>30/05 Sáb</strong></td><td>Last call penúltimo dia · "Amanhã é o último dia"</td><td>Reel "last chance" · Produto + urgência · CTA direto</td><td>Resumo dos kits disponíveis · Última chamada visual</td><td>8h "penúltimo dia" | 10h countdown | 13h "ainda tem seu tamanho?" | 17h urgência | 20h link + last call</td></tr>
+        <tr class="rs4"><td><strong>31/05 Dom</strong></td><td>Último dia · "O mês fecha hoje com essa condição" · Urgência</td><td>Encerramento de maio · Recap emocional · Relacional</td><td>Recap de maio · Momentos do mês · Post de fechamento</td><td>8h "último dia desconto" | 10h timer 23:59 | 13h "já está no carrinho?" | 17h last call final | 20h "obrigada pelo mês ❤️"</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <!-- CRM -->
+  <div id="panel-crm" class="panel">
+    <div class="notice"><strong>Ativar antes de 01/05:</strong> Carrinho abandonado API, régua de aniversário (D-3+D0), confirmação de pedido pós-compra. Solicitar aumento de tier de mensagens na BM.</div>
+    <div class="sl">Campanhas pontuais — WhatsApp (Martz)</div>
+    <div class="tw"><table>
+      <thead><tr><th>Data / Hora</th><th>Segmento</th><th>Campanha</th><th>Copy-âncora</th><th>Objetivo</th></tr></thead>
+      <tbody>
+        <tr class="rs1"><td><strong>01/05 20h</strong></td><td>Compradores 30–90d</td><td>Mães — VIP</td><td>"[Nome], preparamos algo especial que nunca fizemos antes na Villa Veneza 🎁 Kit Dia das Mães — calça + blusa, sacola de presente e frete grátis. A mãe dela (ou você mesma) vai amar. Garante o seu agora ↗"</td><td>1ª compra do kit</td></tr>
+        <tr class="rs1"><td><strong>04/05 19h</strong></td><td>Leads e novos clientes</td><td>Mães — novos</td><td>"Qualquer compra na semana do Dia das Mães já vem embalada para presentear, sem custo extra 🛍️ Escolhe sua peça favorita e ela chega pronta para ser o presente perfeito ↗"</td><td>Aquisição via sacola</td></tr>
+        <tr class="rs1"><td><strong>06/05 10h</strong></td><td>Compradores Sul/SE</td><td>SEDEX Grátis</td><td>"[Nome], você mora no Sul ou Sudeste? ✅ Até sexta, o Sedex é por nossa conta — e o pedido chega antes do Dia das Mães. Hoje é um dos melhores dias para garantir 🚚"</td><td>Urgência logística</td></tr>
+        <tr class="rs1"><td><strong>09/05 19h</strong></td><td>Base ativa não convertida</td><td>Last call Mães</td><td>"[Nome], amanhã é o dia 💐 Kits com sacola de presente e frete grátis. Hoje à meia-noite a condição especial se encerra. Garanta agora com PIX e chega ainda hoje ↗"</td><td>Última conversão S1</td></tr>
+        <tr class="rs2"><td><strong>11/05 19h</strong></td><td>Inativos 60–120d</td><td>Reativação D0</td><td>"Oi [nome] 🌿 A Villa sentiu sua falta. Tem novidades que você ainda não viu — e essa semana o frete é por nossa conta, sem valor mínimo. Só clicar e escolher ↗"</td><td>Reengajamento</td></tr>
+        <tr class="rs2"><td><strong>13/05 19h</strong></td><td>Inativos não abriu D0</td><td>Reativação D2</td><td>"[Nome], não sei se você viu — mas tem frete grátis sem mínimo esperando por você essa semana 🌸 Aproveita antes de sexta ↗"</td><td>Conversão com benefício</td></tr>
+        <tr class="rs2"><td><strong>15/05 12h</strong></td><td>Inativos não convertidos</td><td>Reativação D4</td><td>"[Nome], hoje é o último dia do frete grátis sem mínimo 👋 Depois volta ao normal. Só queria avisar antes de fechar ↗"</td><td>Last call reativação</td></tr>
+        <tr class="rs3a"><td><strong>16/05 20h</strong></td><td>Base ativa (compradores 90d)</td><td>Pré PIX Day</td><td>"[Nome], amanhã a Villa tem algo especial só para quem paga com PIX 💳 Deixa o número salvo que a gente avisa quando abrir ↗"</td><td>Expectativa PIX Day</td></tr>
+        <tr class="rs3a"><td><strong>17/05 9h</strong></td><td>Base ativa</td><td>PIX Day abertura</td><td>"[Nome], o Dia do PIX abriu agora ⚡ Condição exclusiva por 3 dias para quem pagar com PIX. Confirma na hora, entrega mais rápida. Vem garantir ↗"</td><td>Conversão PIX D+0</td></tr>
+        <tr class="rs3a"><td><strong>19/05 12h</strong></td><td>Não convertidos S3A</td><td>PIX Day last call</td><td>"[Nome], hoje é o último dia do Dia do PIX 🔔 Meia-noite encerra. Compra com PIX agora e o valor cai na hora ↗"</td><td>Urgência última hora</td></tr>
+        <tr class="rs3b"><td><strong>22/05 19h</strong></td><td>Base ativa + compradores 0–90d</td><td>Lança Kits Blusas</td><td>"[Nome], acabou de chegar uma novidade que não tínhamos antes: Kits exclusivos de blusa Villa Veneza 🆕 Duas peças com cara de coleção, preço de kit. Exclusivo agora ↗"</td><td>Early access lançamento</td></tr>
+        <tr class="rs4"><td><strong>26/05 19h</strong></td><td>Compradores de calças</td><td>Kits Calças 7%</td><td>"[Nome], essa semana tem kits de calças selecionados com 7% de desconto — as melhores combinações de cores. Só até domingo ↗"</td><td>Fechamento de mês</td></tr>
+        <tr class="rs4"><td><strong>30/05 19h</strong></td><td>Não convertidos S4</td><td>Last call kits</td><td>"[Nome], amanhã é o último dia do kit com desconto. Depois o preço volta ao normal. Garanta o seu ainda hoje ↗"</td><td>Last call S4</td></tr>
+      </tbody>
+    </table></div>
+    <div class="sl">Automações sempre ativas — configurar antes de 01/05</div>
+    <div class="tw"><table>
+      <thead><tr><th>Automação</th><th>Gatilho</th><th>Sequência</th><th>Copy-âncora</th><th>Meta</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Carrinho Abandonado API</strong></td><td>Abandono no checkout</td><td>D0 (2h) + D1 (10h) + D2 (19h)</td><td>D0: "Esqueceu alguma coisa?" | D1: "Sua [peça] ainda está esperando" | D2: "Última chance — frete grátis pra você"</td><td>Taxa recuperação &gt;5%</td></tr>
+        <tr><td><strong>Aniversariante do Dia</strong></td><td>Data de aniversário</td><td>D-3 teaser + D0 oferta</td><td>D0: "Feliz aniversário, [nome]! Hoje a Villa tem um mimo exclusivo do seu dia 🎂"</td><td>Conversão &gt;1,5%</td></tr>
+        <tr><td><strong>Pós-compra D7</strong></td><td>7 dias após pedido</td><td>D7 recompra</td><td>"Sua [peça] ficou linda em você — temos uma novidade que vai combinar perfeitamente"</td><td>Recompra &gt;10% em 30d</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <!-- EMAIL -->
+  <div id="panel-email" class="panel">
+    <div class="notice"><strong>Diagnóstico abril:</strong> abertura 6,08% (benchmark fashion BR: 15–20%) · CTR 0,04% (crítico). <strong>Regra de maio:</strong> assunto direto + curiosidade nos primeiros 40 caracteres. A/B obrigatório em todo disparo. CTAs sempre com PIX em destaque.</div>
+    <div class="tw"><table>
+      <thead><tr><th>Data / Hora</th><th>Segmento</th><th>Assunto A</th><th>Assunto B</th><th>Conteúdo / CTA</th></tr></thead>
+      <tbody>
+        <tr class="rs1"><td><strong>01/05 08h</strong></td><td>Base engajada + segmented</td><td>"Presente que ela vai usar todo dia — não só no domingo"</td><td>"Kit Dia das Mães chegou (e tem sacola grátis)"</td><td>Kits 1 e 2 com foto · Sacola destacada · "Quero garantir meu kit"</td></tr>
+        <tr class="rs1"><td><strong>05/05 19h</strong></td><td>Não abriu e-mail de 01/05</td><td>"Você viu o que tem de novo aqui?"</td><td>"Frete grátis + sacola grátis — kit Dia das Mães"</td><td>Reforço visual · Detalhes de cada kit · CTA por kit separado</td></tr>
+        <tr class="rs1"><td><strong>06/05 08h</strong></td><td>Sul e Sudeste (CEP)</td><td>"Sedex grátis — pedido chega antes do domingo"</td><td>"Mora no Sul ou Sudeste? Veja o que a gente preparou"</td><td>Chamada logística · Prazo por estado · "Garantir com Sedex grátis"</td></tr>
+        <tr class="rs1"><td><strong>09/05 08h</strong></td><td>Não convertidos S1</td><td>"Última chance — meia-noite fecha o kit"</td><td>"Hoje é o último dia. Sério."</td><td>Urgência total · PIX em destaque · "Confirma em segundos"</td></tr>
+        <tr class="rs2"><td><strong>11/05 19h</strong></td><td>Inativos 60–180d</td><td>"A Villa sentiu sua falta 🌿"</td><td>"Oi [nome], você ainda por aqui?"</td><td>Tom acolhedor · Novidades sem pressão · "Ver novidades"</td></tr>
+        <tr class="rs2"><td><strong>14/05 19h</strong></td><td>Não abriu e-mail reativação</td><td>"Frete grátis sem mínimo — só até amanhã"</td><td>"Você não viu isso ainda, [nome]"</td><td>Benefício explícito · Produto destaque · "Comprar com frete grátis"</td></tr>
+        <tr class="rs3a"><td><strong>17/05 08h</strong></td><td>Base ativa</td><td>"Dia do PIX — condição exclusiva aberta"</td><td>"PIX hoje = [benefício] — só por 3 dias"</td><td>Mecânica clara · Produto âncora · "Pagar com PIX"</td></tr>
+        <tr class="rs3a"><td><strong>19/05 12h</strong></td><td>Não abriu/converteu S3A</td><td>"Hoje é o último dia do PIX Day"</td><td>"Encerra meia-noite — [nome], você ainda vai a tempo"</td><td>Urgência · Timer · CTA direto PIX</td></tr>
+        <tr class="rs3b"><td><strong>22/05 09h</strong></td><td>Base engajada + ativos</td><td>"Chegou uma novidade exclusiva Villa Veneza"</td><td>"Nunca tivemos isso antes: Kit Blusas VV"</td><td>Apresentação kits blusas · Visual forte · "Conhecer os kits"</td></tr>
+        <tr class="rs3b"><td><strong>24/05 19h</strong></td><td>Abriu e-mail do lançamento</td><td>"Já escolheu o seu kit de blusa?"</td><td>"Quem viu adorou — vem ver os kits"</td><td>Depoimentos early adopters · "Garantir meu kit"</td></tr>
+        <tr class="rs4"><td><strong>26/05 08h</strong></td><td>Base engajada + compradores calças</td><td>"Kit de calças com 7% — kits curados, preço especial"</td><td>"Duas calças que combinam — e custam menos juntas"</td><td>Kits disponíveis · Desconto em R$ calculado · "Montar meu kit"</td></tr>
+        <tr class="rs4"><td><strong>30/05 08h</strong></td><td>Não convertidos S4</td><td>"Amanhã é o último dia do kit com desconto"</td><td>"[Nome], o desconto vai embora domingo"</td><td>Urgência · Top kits · "Última chance"</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <!-- PRÓXIMOS PASSOS -->
+  <div id="panel-passos" class="panel">
+    <div class="notice"><strong>Maio começa na sexta-feira.</strong> As ações abaixo precisam estar prontas antes das 8h do dia 01/05 para não perder nenhuma janela de receita.</div>
+    <div class="sl">Antes de 01/05 — obrigatório</div>
+    <div class="ng">
+      <div class="nc"><div class="nn">1</div><div><div class="nt">Cadastrar os 2 Kits no Shoppub</div><div class="nb">Kit 1: Regata V + Reta Barra Italiana · Kit 2: Canelada Gola + Jogger. Com sacola e frete grátis visíveis na PDP. Fotos dos kits montados (blusa + calça juntas). Me enviar as URLs para gerar os links UTM completos de cada campanha.</div></div></div>
+      <div class="nc"><div class="nn">2</div><div><div class="nt">Ativar campanhas Martz</div><div class="nb">Carrinho abandonado API (D0/D1/D2) + Régua de aniversário (D-3+D0) + Segmento de reativação 60d pronto para disparar em 11/05. Solicitar aumento de tier de mensagens da BM.</div></div></div>
+      <div class="nc"><div class="nn">3</div><div><div class="nt">Produção de conteúdo em bloco</div><div class="nb">Gravar Reels e conteúdos das semanas 1 e 2 até 30/04 e agendar. Volume alto (2R+5St+1C/dia) exige produção antecipada para não sobrecarregar durante a semana do Dia das Mães.</div></div></div>
+      <div class="nc"><div class="nn">4</div><div><div class="nt">Criativos de tráfego pago</div><div class="nb">2 criativos estáticos + 1 vídeo por kit para Meta Ads. Rodar em Advantage+ com lookalike de compradores de calça + blusa. Geo-segmentar Sul/Sudeste para Sedex grátis (06–08/05). Ativar até 02/05.</div></div></div>
+      <div class="nc"><div class="nn">5</div><div><div class="nt">Definir kits da Semana 4</div><div class="nb">Selecionar pares de calças para os kits com 7% (ex: Jogger Preta + Bege; Reta Cru + Marrom). Verificar estoque por cor/tamanho. Cadastrar no Shoppub com desconto aplicado até 24/05.</div></div></div>
+      <div class="nc"><div class="nn">6</div><div><div class="nt">UTMs — me envie as URLs</div><div class="nb">Com as URLs dos kits cadastrados no Shoppub, gero a planilha completa de links UTM para cada disparo de e-mail e WhatsApp do mês. Padrão: utm_source / utm_medium / utm_campaign / utm_content.</div></div></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="overlay" onclick="cm(event)">
+  <div class="modal">
+    <button class="mcl" onclick="document.getElementById('modal').classList.remove('open')">✕</button>
+    <div class="mey" id="mey"></div>
+    <div class="mti" id="mti"></div>
+    <div class="mbo" id="mbo"></div>
+  </div>
+</div>
+
+<script>
+const D={
+1:{e:"01/05 · Sexta-feira",t:"Lançamento — Kits Dia das Mães",b:"<strong>Marco do mês.</strong> Primeiro dia de maio e abertura da semana mais importante do calendário.<hr><strong>E-mail 8h:</strong> Disparo de abertura para base engajada com A/B de assunto.<br><strong>Social 12h:</strong> Reel de apresentação dos dois kits.<br><strong>Social 19h:</strong> Reel de unboxing da sacola de presente.<br><strong>WA 20h:</strong> Disparo para compradores 30–90 dias com copy VIP.<hr><strong>Paid Social:</strong> Subir criativos novos dos kits em Advantage+ com lookalike de compradores de calça + blusa."},
+6:{e:"06/05 · Quarta-feira",t:"SEDEX Grátis — Começa hoje para Sul e Sudeste",b:"<strong>Urgência logística:</strong> Sedex grátis de 06 a 08/05 para Sul e Sudeste.<hr><strong>E-mail 8h:</strong> Segmentar por CEP. Chamada: 'Mora no Sul ou Sudeste? O Sedex veio por nossa conta'.<br><strong>WA 10h:</strong> Disparar para compradores da região.<br><strong>Social 12h:</strong> Reel de urgência logística.<br><strong>Social 19h:</strong> Reel comparativo bem-humorado.<hr><strong>Nota:</strong> PIX (D+0) é o mais estratégico aqui — pagamento hoje, entrega mais rápida."},
+9:{e:"09/05 · Sábado",t:"Last Call — Semana das Mães",b:"<strong>Último dia da condição especial.</strong> Todos os canais em urgência máxima.<hr><strong>E-mail 8h:</strong> 'Última chance — meia-noite fecha o kit' para não convertidos.<br><strong>Social 12h:</strong> Reel last call geral.<br><strong>Social 19h:</strong> Reel emocional.<br><strong>WA 19h:</strong> Disparo para base ativa não convertida.<hr>Sedex grátis já encerrou ontem. Hoje o foco é conversão via transportadora normal + PIX destacado."},
+10:{e:"10/05 · Domingo",t:"Dia das Mães — Não vender hoje",b:"<strong>Regra absoluta:</strong> Nenhuma oferta hoje. Qualquer promoção no Dia das Mães quebra o vínculo emocional construído na semana.<hr>Conteúdo de celebração e humanização de marca:<br>• Reel 12h: 'Para a mulher que você é' — sem produto<br>• Reel 19h: Bastidores — por que a VV faz o que faz<br>• Stories: Repost de clientes com kits + mensagem da equipe<hr>As vendas da semana já foram feitas. Hoje é dia de fortalecer a marca."},
+11:{e:"11/05 · Segunda-feira",t:"Reativação — D0 (saudade, sem oferta ainda)",b:"<strong>Início da Semana 2.</strong> Primeiro contato com a base inativa após o Dia das Mães.<hr><strong>WA 19h:</strong> Disparo para inativos 60–120 dias com copy de saudade. <em>Não revelar a oferta ainda.</em> A surpresa do frete grátis vem no D2 (13/05).<br><strong>Social:</strong> Novidades e bastidores — não forçar conversão hoje.<hr><strong>Tom:</strong> 'Voltamos ao normal, mas tem muita novidade esperando por você.'"},
+17:{e:"17/05 · Domingo",t:"PIX Day — Abertura",b:"<strong>Flash Sale PIX — caixa rápido D+0.</strong> Comunicar em todos os canais simultaneamente.<hr><strong>E-mail 8h:</strong> Abertura da campanha com A/B de assunto.<br><strong>WA 9h:</strong> Disparo base ativa com copy de abertura.<br><strong>Social 12h:</strong> Reel de abertura com energia alta.<br><strong>Stories:</strong> Countdown + timer + link produto.<hr>Repetir em toda comunicação: PIX = confirmação imediata e entrega mais rápida."},
+20:{e:"20/05 · Quarta-feira",t:"Teaser — Kits Blusas (revelação amanhã)",b:"<strong>Início do lançamento.</strong> Hoje é só teaser — nada de preço ou link de compra. Objetivo: gerar curiosidade e expectativa.<hr>• Social 12h: Bastidores + 'novidade chegando que nunca fizemos aqui'<br>• Social 19h: Close em detalhe sem revelar o produto completo<br>• Stories: Enquete 'chuta o que é' + 'amanhã revela'<hr>A revelação completa acontece em 21/05. O teaser aumenta as visualizações do Reel de lançamento."},
+26:{e:"26/05 · Terça-feira",t:"Kits Calças 7% — Abertura da Semana 4",b:"<strong>Fechamento de mês.</strong> Kits de calças selecionados com 7% de desconto. Comunicar como 'kit curado com condição especial', nunca como liquidação.<hr><strong>E-mail 8h:</strong> Abertura para base engajada.<br><strong>WA 19h:</strong> Disparo para compradores de calças com copy direta.<br><strong>Social:</strong> Apresentação dos kits disponíveis.<hr><strong>Operacional:</strong> Verificar estoque por cor/tamanho antes de comunicar. Kits devem estar cadastrados no Shoppub com desconto já aplicado."}
+};
+
+function showTab(id,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('panel-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+function od(d){
+  const data=D[d];if(!data)return;
+  document.getElementById('mey').textContent=data.e;
+  document.getElementById('mti').textContent=data.t;
+  document.getElementById('mbo').innerHTML=data.b;
+  document.getElementById('modal').classList.add('open');
+}
+function cm(e){if(e.target===document.getElementById('modal'))document.getElementById('modal').classList.remove('open');}
+</script>
+</body>
+</html>
